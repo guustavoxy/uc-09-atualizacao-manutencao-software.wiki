@@ -1,7 +1,7 @@
 Esta versão traz melhorias focadas em usabilidade, organização de layout e refinamento de interface.
 
 🚀 Novas Funcionalidades
-Implementação da Seção de Contato (Issue #15): Adição de um formulário interativo de contato e exibição de informações de localização, permitindo maior comunicação direta com o cliente.
+Implementação da Seção de Contato [(Issue #15)]: Adição de um formulário interativo de contato e exibição de informações de localização, permitindo maior comunicação direta com o cliente.
 
 Otimização do Agendamento (Issue #18): Reformulação do bloco de agendamento, movendo-o para o final da página como uma chamada de conversão (Call to Action), com layout otimizado para dispositivos móveis.
 
