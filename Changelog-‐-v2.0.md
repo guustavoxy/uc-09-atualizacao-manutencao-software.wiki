@@ -6,51 +6,42 @@
 
 ## 🚀 Features
 
-- **feat(whatsapp): adicionar botão flutuante de contato** ([#15](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/15))
-  Implementado botão fixo com link direto via `wa.me`, permitindo comunicação rápida com o cliente sem sair da página.
+- **feat(agendamento): implementar sistema de agendamento online** ([#12](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/12))
+  Desenvolvimento do formulário de agendamento com seleção de serviços, data e horário para captação de clientes.
 
-- **feat(agendamento): criar formulário de agendamento online** ([#14](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/14))
-  Adicionado formulário com campos de nome, serviço, data e horário. Estrutura semântica em HTML puro.
+- **feat(galeria): implementar galeria de fotos dos pets** ([#11](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/11))
+  Adição de seção visual para exibição de fotos de atendimentos realizados, utilizando componentes de grid responsivo.
 
-- **feat(galeria): implementar galeria de fotos responsiva** ([#13](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/13))
-  Criada seção de galeria com grid responsivo via Tailwind (`grid md:grid-cols-3`) para exibição de imagens dos pets.
+- **feat(whatsapp): implementar botão flutuante de WhatsApp** ([#9](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/9))
+  Adicionado botão flutuante posicionado no canto da tela com link direto para o WhatsApp, facilitando o contato rápido.
+
+- **feat(servicos): implementação da grade de serviços** ([#5](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/5))
+  Criação e estruturação da seção de serviços oferecidos com cards informativos e ícones.
 
 ---
 
 ## 🐛 Bug Fixes
 
-- **fix(nav): corrigir menu quebrado no mobile** ([#12](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/12))
-  Layout do menu ajustado com classes Tailwind (`flex`, `md:flex-row`, `hidden`) para garantir responsividade em dispositivos móveis.
+- **fix(meta): atualizar idioma e copyright** ([#10](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/10))
+  Correção do atributo de linguagem no `html` e atualização do ano de copyright no rodapé para conformidade legal.
 
-- **fix(servicos): preencher seção de serviços vazia** ([#11](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/11))
-  Adicionados cards de serviços com estrutura em grid e estilização via Tailwind.
+- **fix(content): corrigir erros de ortografia e títulos** ([#8](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/8))
+  Revisão ortográfica completa em todo o site e correção do `title` da página para exibição correta na aba do navegador.
 
-- **fix(form): corrigir atributos do formulário de contato** ([#10](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/10))
-  Corrigidos atributos `id` e `for` desassociados e reestruturado o HTML do formulário para funcionamento correto.
+- **fix(content): corrigir inconsistência no horário de funcionamento** ([#7](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/7))
+  Padronização dos horários de atendimento exibidos nas diferentes seções da página.
 
-- **fix(footer): atualizar ano do copyright** ([#9](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/9))
-  Ano atualizado manualmente no footer para refletir o ano vigente.
+- **fix(a11y): melhorar contraste no agendamento e "Quem Somos"** ([#6](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/6))
+  Ajuste de cores hexadecimais nos botões e textos para atender aos padrões de contraste WCAG, garantindo acessibilidade.
 
-- **fix(contato): substituir número de telefone placeholder** ([#8](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/8))
-  Número fictício removido e substituído pelo número de contato válido do estabelecimento.
+- **fix(content): corrigir dados de contato e placeholders** ([#4](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/4))
+  Substituição de números de telefone e informações de placeholder por dados reais de contato.
 
-- **fix(contato): corrigir domínio do endereço de email** ([#7](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/7))
-  Domínio incorreto `.com.rb` corrigido para `.com.br`.
+- **fix(ui): corrigir menu de navegação responsivo** ([#3](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/3))
+  Correção da exibição do menu mobile (hambúrguer) que não estava funcionando ou apresentando quebras de layout.
 
-- **fix(horario): padronizar horário de funcionamento** ([#6](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/6))
-  Horário de funcionamento unificado em todas as seções da página, eliminando inconsistências.
+- **fix(js): corrigir formulário de contato** ([#2](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/2))
+  Ajustes no JavaScript e nos atributos de formulário para garantir o funcionamento do envio de mensagens.
 
-- **fix(a11y): melhorar contraste do texto "Quem Somos"** ([#5](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/5))
-  Classe de cor ajustada de `text-gray-300` para `text-gray-700`, atendendo critérios mínimos de contraste (WCAG AA).
-
-- **fix(a11y): corrigir legibilidade do botão de agendamento** ([#4](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/4))
-  Contraste do botão corrigido com fundo mais escuro e texto branco, garantindo leitura adequada.
-
-- **fix(assets): corrigir caminhos das imagens** ([#3](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/3))
-  Caminhos atualizados para o diretório correto `imagens/`, resolvendo falha no carregamento de todas as imagens da página.
-
-- **fix(content): corrigir erros ortográficos no texto inicial** ([#2](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/2))
-  Revisão textual completa da seção inicial com correção de erros de português.
-
-- **fix(branding): corrigir nome do site** ([#1](https://github.com/gabrielgirardeli/uc-09-atualizacao-manutencao-software/issues/1))
-  Nome do site ajustado para **Patas Felizes** em todos os pontos da interface.
+- **fix(assets): corrigir imagens quebradas** ([#1](https://github.com/guustavoxy/uc-09-atualizacao-manutencao-software/issues/1))
+  Correção dos caminhos das imagens (`src`) em todos os componentes para solucionar falhas no carregamento de arquivos.
